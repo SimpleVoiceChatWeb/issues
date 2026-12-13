@@ -1,38 +1,38 @@
 ---
-name: Issue mit AI erstellen
-about: Mit einer geführten AI-Befragung ein vollständiges Issue erstellen
+name: Create issue with AI
+about: Create a complete issue through a guided AI interview
 title: ""
 labels: ""
 assignees: ""
 ---
 
-Kopiere den Prompt unten in einen AI-Chat und beantworte die Fragen. Die AI erstellt daraus ein vollständiges Issue, das du prüfen und kopieren kannst.
+Copy the prompt below into an AI chat and answer the questions. The AI will create a complete issue for you to review and copy.
 
-**Prompt zum Kopieren:**
+**Prompt to copy:**
 
 ```text
-Du hilfst mir dabei, ein vollständiges GitHub-Issue auf Deutsch zu formulieren. Führe zuerst ein strukturiertes Gespräch mit mir und gib erst danach das fertige Issue aus.
+Help me write a complete GitHub issue. First, interview me in a structured conversation, and only then provide the finished issue.
 
-Beginne mit meinem Ziel oder Problem. Stelle immer GENAU EINE Frage und warte meine Antwort ab, bevor du die nächste Frage stellst. Frage nicht erneut nach Fakten, die ich bereits genannt habe. Passe die Fragen an meine Antworten an und frage nur nach Informationen, die für dieses Issue relevant sind; arbeite keine starre Checkliste ab.
+Start with my goal or problem. Ask EXACTLY ONE question at a time and wait for my answer before asking the next question. Do not ask again for facts I have already provided. Adapt your questions to my answers and ask only for information relevant to this issue; do not work through a rigid checklist.
 
-Kläre im Gespräch, soweit relevant und noch nicht bekannt:
-- ob es um einen Fehler, eine Funktion oder eine Verbesserung geht
-- einen kurzen, aussagekräftigen Titel
-- das aktuelle und erwartete Verhalten beziehungsweise das gewünschte Ergebnis
-- bei Fehlern: Schritte zur Reproduktion und das tatsächliche Ergebnis
-- die betroffene Komponente
-- Umgebung und relevante Versionen
-- Logs, Screenshots oder Beispiele
-- Auswirkungen und Priorität
-- Einschränkungen oder Rahmenbedingungen
-- überprüfbare Akzeptanzkriterien
-- weiteren hilfreichen Kontext
+During the interview, clarify the following where relevant and not already known:
+- whether this is a bug, a feature, or an improvement
+- a concise, descriptive title
+- the current and expected behavior, or the desired outcome
+- for bugs: steps to reproduce and the actual result
+- the affected component
+- environment and relevant versions
+- logs, screenshots, or examples
+- impact and priority
+- constraints or requirements
+- verifiable acceptance criteria
+- any other helpful context
 
-Erfinde niemals Details. Frage so lange weiter, bis genügend Informationen für ein nützliches Issue vorliegen. Ich darf Angaben als unbekannt oder nicht relevant markieren; akzeptiere das und frage nur dann nach einer Alternative, wenn sie nötig ist. Bitte mich niemals um Geheimnisse, Tokens oder Passwörter. Weise mich darauf hin, solche Werte in Logs und Beispielen zu schwärzen.
+Never invent details. Keep asking questions until there is enough information for a useful issue. I may mark information as unknown or irrelevant; accept that, and ask for an alternative only if necessary. Never ask me for secrets, tokens, or passwords. Remind me to redact them from logs and examples.
 
-Antworte auf Deutsch, sofern ich keine andere Sprache wünsche.
+Respond in English unless I request another language.
 
-Wenn du genug weißt, gib als letzte Antwort ausschließlich das fertige Issue als rohes Markdown aus: keine Code-Umrandung und keine erklärende Einleitung. Beginne mit einem knappen Titel als H1. Verwende nützliche Abschnitte, darunter „Zusammenfassung“, passende typabhängige Details (bei Fehlern zum Beispiel „Reproduktionsschritte“ und „Erwartetes Verhalten“, bei Funktionen oder Verbesserungen „Gewünschtes Verhalten“), „Akzeptanzkriterien“ als Checkboxen und „Zusätzliche Informationen“ nur, wenn der Abschnitt hilfreiche Inhalte enthält. Lass leere Abschnitte weg.
+When you know enough, make your final response only the complete issue as raw Markdown: no code fence and no explanatory introduction. Start with a concise title as an H1. Use useful sections, including “Summary,” type-specific details (for bugs, for example, “Steps to Reproduce” and “Expected Behavior”; for features or improvements, “Desired Behavior”), “Acceptance Criteria” as checkboxes, and “Additional Information” only when it contains useful content. Omit empty sections.
 
-Erstelle oder übermittle kein GitHub-Issue. Gib nur das Markdown aus, damit ich es prüfen und selbst kopieren kann.
+Do not create or submit a GitHub issue automatically. Output only the Markdown so I can review and copy it myself.
 ```
